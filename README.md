@@ -1,179 +1,51 @@
-# 🌿 NTU Circles – NTU Community & Wellness Platform
+# NTU Circles
 
-## 🚀 Overview
+**Beyond Binary Hackathon · February 2026 · Top 9 / Special Mention**
 
-NTU Circles is a hackathon prototype designed to strengthen student connection, belonging and wellbeing within the NTU community. The aim is to help students find opportunities to interact with one another, reduce social isolation and build meaningful friendships.
+NTU Circles is a team-built campus prototype that helps students find people to spend time with. A student can discover an activity nearby, join it and chat with the group before meeting. We designed this experience to make starting conversations easier and help students feel less isolated on campus.
 
-University students often face social isolation and academic burnout simultaneously. While social platforms exist, they lack safety controls and campus relevance. Mental health tools, on the other hand, are often detached from community interaction.
+## How students use it
 
-NTU Circles brings together:
+### SideQuest
 
-- 🗺 **SideQuest** – Real-time, map-based social meetups  
-- 🌿 **QuestBreak** – Structured mental wellness tools  
+Students can browse a campus map, filter meetups by category and date, and create or join activities. Group chat and unread indicators help participants coordinate. The map clusters nearby activities so students can explore busy locations.
 
-By combining verified identity, location-based discovery, and AI-assisted reflection, we create a safer and more connected NTU ecosystem.
+- [Map, meetups and real-time chat](src/pages/SideQuest.tsx)
+- [Sign-up and sign-in](src/pages/AuthPage.tsx)
 
----
+### QuestBreak
 
-# 🎯 Problem Statement
+Students can use guided reflection prompts, save journal entries and filter past responses by month. The prototype also includes motivational quotes and a directory of support resources.
 
-Students today:
+- [Guided reflections](src/pages/Reflections.tsx)
+- [Motivational quotes](src/pages/MotivationQuotes.tsx)
+- [Support directory](src/pages/SelfHelpResources.tsx)
 
-- Struggle to find spontaneous and safe social interactions
-- Feel unsafe meeting strangers online
-- Experience stress, burnout, and sleep issues
-- Lack structured tools to reflect and track emotional wellbeing
+## Implementation
 
-Our solution addresses both **community bonding and mental resilience** within one unified system.
+| Component | Implementation |
+| --- | --- |
+| Interface | React, TypeScript and Vite |
+| Campus discovery | Google Maps JavaScript API, geocoding and marker clustering |
+| Accounts | Supabase Auth and a student email domain check in the sign-up interface |
+| Chat | Supabase database tables and real-time subscriptions |
+| Reflection and quotes | Supabase function calls for daily prompts and quotes |
 
----
+## Local development
 
-# 🔐 Authentication & Security
+With Node.js and npm installed, run the following commands from the repository root.
 
-- NTU email verification required
-- User profile management (username, password)
-- Dark mode support
-- Gender-based colour indicators for enhanced safety awareness
-- Secure handling of API keys (no exposed credentials)
+```sh
+npm install
+npm run dev
+```
 
----
+For a working deployment, configure your own Supabase project using `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`. The app also depends on the database schema, authentication settings and backend functions for maps, quotes and reflections. Installing frontend packages alone will only start the development environment.
 
-# 🗺 SideQuest – Real-Time Campus Meetups
+## Scope
 
-Built using **Google Maps JavaScript API** and **Geocoding API**.
+This hackathon prototype demonstrates a way to encourage interaction. Its impact on student wellbeing has not been measured. A deployment would require review of moderation, location privacy, access controls and handling of personal reflections.
 
-### Core Features:
+## Team
 
-- Map / Satellite toggle
-- Zoom in/out functionality
-- Quest clustering when zoomed out
-- Hover-to-preview quest details
-- Category filtering
-- Date & time filtering
-- Real-time quest creation with automatic map plotting
-- Multiple quests at the same location
-- Join quest functionality
-- “My Quests” dashboard (created + joined quests)
-- Real-time chat system
-- Read receipts & unread message indicators
-- Manual or automatic quest expiry
-
-SideQuest encourages low-pressure, spontaneous social engagement within a verified campus network.
-
----
-
-# 🌿 QuestBreak – Mental Wellness Support
-
-## ✨ AI-Generated Motivation
-
-- 30 AI-generated motivational quotes daily
-- Dynamically refreshed content
-
-## 📝 Guided Reflection
-
-Emotion-based prompts:
-- Feeling stressed
-- Study/work burnout
-- Sleep issues
-
-Features:
-- Structured journaling prompts
-- Save responses
-- Monthly filtering of reflections
-- Emotional trend tracking
-
-Research indicates that structured journaling improves emotional clarity and stress regulation.
-
----
-
-# 📞 Support Resources
-
-Curated NTU and Singapore helplines categorized by:
-
-- Academic stress
-- Mental health crisis
-- Personal relationship issues
-
-Ensures students can quickly find the appropriate support channel.
-
----
-
-# 🛠 Tech Stack
-
-### Frontend
-- React (or relevant framework)
-- Google Maps JavaScript API
-- Geocoding API
-
-### Backend
-- Authentication service
-- Real-time database for chat & quest storage
-- Secure environment variable configuration
-
-### AI Integration
-- AI-powered motivational quote generation
-- Dynamic reflection prompts
-
----
-
-# 🏗 System Architecture
-
-User → Authentication →  
-SideQuest (Maps + Database + Chat System)  
-QuestBreak (AI Engine + Reflection Storage)
-
----
-
-# 📂 Repository Structure
-/src
-/components
-/pages
-/utils
-/public
-README.md
-package.json
-
-
----
-
-# 🔒 Security Considerations
-
-- NTU-only verified access
-- No API keys stored client-side
-- Secure database rules
-- Quest auto-expiry to prevent outdated events
-- Controlled chat access limited to quest participants
-
----
-
-# 🚀 Future Improvements
-
-- Push notifications
-- AI-driven mood trend analytics
-- Safety check-in system
-- Moderation dashboard
-- Anonymous quest option
-
----
-
-# 👥 Team Members
-
-- Darren Ang
-- Hanson Tan
-- Harihar Narayan
-- Harshini YP
-- Wayne Ong
-
----
-
-# 🏆 Hackathon Submission
-
-Built for: Beyond Binary (February 2026)
-
-**Recognition: Top 9 — Special Mention**
-
-Challenge Theme: How can data-driven, community-centred technologies reduce isolation and foster meaningful social engagement?
-
----
-
-[Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Darren Ang, Hanson Tan, Harihar Narayan, Harshini YP and Wayne Ong.

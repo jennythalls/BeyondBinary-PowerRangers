@@ -2,11 +2,11 @@
 
 ## 🚀 Overview
 
-NTU Circles is a secure, NTU-exclusive digital platform designed to strengthen student connection and mental wellbeing.
+NTU Circles is a hackathon prototype designed to strengthen student connection, belonging and wellbeing within the NTU community. The aim is to help students find opportunities to interact with one another, reduce social isolation and build meaningful friendships.
 
 University students often face social isolation and academic burnout simultaneously. While social platforms exist, they lack safety controls and campus relevance. Mental health tools, on the other hand, are often detached from community interaction.
 
-SafeSpace integrates:
+NTU Circles brings together:
 
 - 🗺 **SideQuest** – Real-time, map-based social meetups  
 - 🌿 **QuestBreak** – Structured mental wellness tools  
@@ -168,7 +168,10 @@ package.json
 
 # 🏆 Hackathon Submission
 
-Built for: Beyond Binary
+Built for: Beyond Binary (February 2026)
+
+**Recognition: Top 9 — Special Mention**
+
 Challenge Theme: How can data-driven, community-centred technologies reduce isolation and foster meaningful social engagement?
 
 ---
